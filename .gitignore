@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Local/private data
+.imcrawl/
+*.db
+*.db-shm
+*.db-wal
+chat.db*
+AddressBook-v*.abcddb*
+
+# macOS
+.DS_Store
